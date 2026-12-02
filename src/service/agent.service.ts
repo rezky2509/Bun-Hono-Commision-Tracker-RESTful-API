@@ -47,7 +47,6 @@ export const paginateResult = async(page:number)  => {
 export const fetchAgentByName = async(nameQuery:string,agentCode?:string)=>{
     // Desctructure to exclude field id     
 
-
     const result = await db.select().from(agentsTable)
     .where(
         agentCode ? 

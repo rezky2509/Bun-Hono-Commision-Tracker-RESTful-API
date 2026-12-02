@@ -15,16 +15,18 @@ import { HonoEnv } from "../types/types";
 
 export const authMiddleWare = createMiddleware<HonoEnv>(async(context,next)=>{
     // Fetch Session 
+    // console.log(`Reading headers ${context.req.raw.headers.get.toString}`)
     const session = await auth.api.getSession({
         headers: context.req.raw.headers
     })
+
 
     // Check using getSession or not. OR need to be specific
     // Check session if exist
     if(!session){
         console.log('Session not valid')
         return context.json({
-            error: 'Unauthorized Acess'
+            error: 'Unauthorized Access'
         },401)
     }   
 
