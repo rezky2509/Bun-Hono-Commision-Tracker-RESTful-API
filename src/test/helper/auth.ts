@@ -2,6 +2,7 @@ import { auth } from "../../utils/auth";
 
 let bearerToken: string | null = null;
 
+// Temporary Test user
 const TEST_USER = {
     email: "itikterbang@gmail.com",
     password: "123456789"
