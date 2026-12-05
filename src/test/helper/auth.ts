@@ -2,10 +2,10 @@ import { auth } from "../../utils/auth";
 
 let bearerToken: string | null = null;
 
-const TEST_USER = {
-    email: "nyonyacarmenita@gmail.com",
-    password: "123456789"
-}
+// const TEST_USER = {
+//     email: "nyonyacarmenita@gmail.com",
+//     password: "123456789"
+// }
 const COOKIE_NAME = "better-auth.session_token";
 
 
